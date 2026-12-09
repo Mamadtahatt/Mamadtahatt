@@ -39,11 +39,11 @@ A Telegram bot that downloads Instagram reels, posts and carousels — with qual
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Mamadtahatt&show_icons=true&theme=midnight-purple&hide_border=true"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mamadtahatt&theme=midnight_purple"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mamadtahatt&layout=compact&theme=midnight-purple&hide_border=true"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mamadtahatt&theme=midnight_purple"/>
 </p>
 
 ---
